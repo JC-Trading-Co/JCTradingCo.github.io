@@ -1,152 +1,100 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JC Trading Co — Proprietary Trading, Built With Discipline</title>
-  <meta name="description" content="JC Trading Co is a private trading company focused on futures markets, systematic research, risk discipline, and human-led decision-making.">
-  <link rel="canonical" href="https://jctrading-company.com/">
-  <meta name="theme-color" content="#1c1c1c">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="JC Trading Co">
-  <meta property="og:title" content="JC Trading Co">
-  <meta property="og:description" content="Proprietary trading, built with discipline.">
-  <meta property="og:url" content="https://jctrading-company.com/">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JC Trading Co — AI, Discipline, and the Future of Trading</title>
+<meta name="description" content="JC Trading Co explores the potential of AI in trading with founder discipline, rigorous process, and transparent results.">
+<style>
+:root{--bg:#0d0d0f;--panel:#141416;--line:#26262a;--text:#f2efe9;--muted:#a8a49b;--accent:#c9b48a;--radius:18px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 32px}html,body{overflow-x:hidden}img,svg{max-width:100%;height:auto}
+header{position:sticky;top:0;background:rgba(13,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:20px;flex-wrap:wrap}
+.brand{letter-spacing:.22em;font-weight:800;font-size:14px}.brand span{color:var(--accent)}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;font-size:14px}
+.hero{padding:110px 0 84px;border-bottom:1px solid var(--line)}
+.kicker{letter-spacing:.24em;text-transform:uppercase;color:var(--accent);font-size:12px;font-weight:800}
+h1{font-size:clamp(44px,7vw,84px);line-height:.98;letter-spacing:-.04em;margin:22px 0;max-width:900px}
+.lede{font-size:clamp(18px,2.4vw,24px);color:var(--muted);max-width:760px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.btn{border:1px solid var(--line);border-radius:999px;padding:13px 22px;text-decoration:none;font-weight:700}
+.btn.primary{background:var(--text);color:#111;border-color:var(--text)}
+section{padding:78px 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(30px,4vw,48px);letter-spacing:-.03em;margin:10px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px}.card h3{margin:0 0 10px}.muted{color:var(--muted)}
+.ph{max-width:100%;overflow-wrap:anywhere;border:1px dashed #4a4438;color:var(--accent);border-radius:10px;padding:10px 14px;display:inline-block;margin:6px 6px 0 0;font-size:14px}
+.metric{font-size:42px;font-weight:800;letter-spacing:-.03em}.label{color:var(--muted);text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}
+table{width:100%;border-collapse:collapse;margin-top:18px}td,th{border-bottom:1px solid var(--line);padding:14px 8px;text-align:left}th{color:var(--muted);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.logos{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:26px}.logo{background:#101012;border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;min-height:150px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.logo small{color:var(--muted)}svg{margin:0 auto}
+footer{padding:44px 0 70px;color:var(--muted);font-size:14px}
+@media(max-width:860px){.wrap{padding:0 20px}.grid,.grid2{grid-template-columns:1fr}.hero{padding:64px 0 52px}section{padding:56px 0}h1{font-size:42px}.card,.skel{padding:22px}nav{gap:16px}}
 
-  <header class="site-header">
-    <a class="brand" href="./" aria-label="JC Trading Co home">
-      <span class="brand-mark" aria-hidden="true">JC</span>
-      <span class="brand-name">JC Trading Co</span>
-    </a>
-    <nav class="site-nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#focus">Focus</a>
-      <a href="#principles">Principles</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+.skel{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:var(--panel)}
+.bar{height:14px;border-radius:999px;background:linear-gradient(90deg,#222227 25%,#33333a 50%,#222227 75%);background-size:200% 100%;animation:shimmer 1.6s infinite;margin:12px 0}
+.bar.short{width:42%}.bar.mid{width:68%}.bar.tall{height:44px;border-radius:12px}
+@keyframes shimmer{to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){.bar{animation:none}}
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Private trading company · Futures markets</p>
-      <h1 id="hero-title">Proprietary trading,<br><span>built with discipline.</span></h1>
-      <p class="hero-copy">
-        JC Trading Co is a private trading company focused on systematic research,
-        careful risk management, and human-led decision-making.
-      </p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="#focus">Explore our focus</a>
-        <a class="button button-secondary" href="mailto:jchau@jctrading-company.com">Contact us</a>
-      </div>
-    </section>
+body{position:relative}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.55;
+background:
+ radial-gradient(900px 520px at 82% -10%, rgba(201,180,138,.14), transparent 62%),
+ radial-gradient(760px 480px at 8% 18%, rgba(255,255,255,.055), transparent 60%),
+ linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+ linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+background-size:auto,auto,72px 72px,72px 72px}
+body::after{content:"";position:fixed;inset:auto -10% -18% -10%;height:52vh;z-index:-1;pointer-events:none;opacity:.16;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 360' preserveAspectRatio='none'%3E%3Cpath d='M0 300 L140 262 L260 282 L390 205 L520 232 L650 150 L790 182 L920 96 L1060 124 L1200 42' fill='none' stroke='%23c9b48a' stroke-width='2'/%3E%3Cpath d='M0 322 L160 292 L300 308 L450 242 L610 266 L760 196 L900 222 L1040 148 L1200 96' fill='none' stroke='%23ffffff' stroke-width='1' opacity='.55'/%3E%3Cg fill='%23ffffff'%3E%3Crect x='382' y='188' width='16' height='54'/%3E%3Crect x='642' y='132' width='16' height='58'/%3E%3Crect x='912' y='80' width='16' height='52'/%3E%3C/g%3E%3C/svg%3E") center/cover no-repeat}
+header .wrap{padding-left:56px;padding-right:56px}
+.brand{margin-left:8px}
+@media(max-width:860px){header .wrap{padding-left:28px;padding-right:28px}.brand{margin-left:4px}}
+</style></head><body>
+<header><div class="wrap nav"><div class="brand" style="display:flex;align-items:center;gap:12px"><span style="color:var(--text)">JC</span> <span>TRADING CO</span></div>
+<nav><a href="#about">About</a><a href="#ai">AI in Trading</a><a href="#results">Results</a><a href="#social">Social</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
 
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="section-heading">
-        <p class="section-label">About</p>
-        <h2 id="about-title">A focused operation, not a signal service.</h2>
-      </div>
-      <div class="prose">
-        <p>
-          We trade for our own account and build the research, review, and
-          decision systems around that work. Technology helps us prepare,
-          check, and learn — final judgment stays human.
-        </p>
-        <p>
-          JC Trading Co does not manage client capital, sell trading signals,
-          or provide personalized financial advice.
-        </p>
-      </div>
-    </section>
+<div style="letter-spacing:.34em;font-weight:800;font-size:15px">JC TRADING CO</div><div style="letter-spacing:.34em;color:var(--muted);font-size:12px;margin-top:10px">AI TRADING</div>
+<h1>AI has potential in trading. Discipline decides what it becomes.</h1>
+<p class="lede">JC Trading Co is building a rigorous, human-led trading operation at the intersection of futures, prop-firm trading, and artificial intelligence — experimental in field, disciplined in method.</p>
+<div class="btns"><a class="btn primary" href="#social">Follow JC Trading Co</a><a class="btn" href="#results">View Results</a><a class="btn" href="mailto:jchau@jctrading-company.com">Contact</a></div>
+</div>
 
-    <section class="section" id="focus" aria-labelledby="focus-title">
-      <div class="section-heading">
-        <p class="section-label">Focus areas</p>
-        <h2 id="focus-title">Where the work happens.</h2>
-      </div>
+<section id="about"><div class="kicker">About</div><h2>Founded by Justin Chau.</h2>
+<p class="muted" style="max-width:820px;font-size:18px">Justin Chau founded JC Trading Co to explore a simple question with serious method: what happens when AI is brought into the trading workspace without surrendering judgment? The answer being built here is not automation for its own sake. It is research with rigor, risk with rules, journaling without excuses, and a human decision at the centre. In a new and experimental field, JC Trading Co’s edge is discipline — in technique, in design, and in review.</p>
+<div class="grid">
+<div class="card"><h3>Founder-led</h3><p class="muted">One accountable decision-maker. No black box making the call.</p></div>
+<div class="card"><h3>Innovative</h3><p class="muted">AI applied to research, preparation, risk checks, and review.</p></div>
+<div class="card"><h3>Rigorous</h3><p class="muted">Process first. Results recorded, separated, and reviewed.</p></div>
+</div></section>
 
-      <div class="card-grid">
-        <article class="card">
-          <p class="card-number">01</p>
-          <h3>Market research</h3>
-          <p>Structured study of futures markets, setups, and conditions before capital is put at risk.</p>
-        </article>
-        <article class="card">
-          <p class="card-number">02</p>
-          <h3>Risk discipline</h3>
-          <p>Predefined limits, position sizing, and a willingness to stand aside when conditions do not fit.</p>
-        </article>
-        <article class="card">
-          <p class="card-number">03</p>
-          <h3>Human-in-the-loop systems</h3>
-          <p>Software and AI-assisted tools support preparation and review. A person approves the decision.</p>
-        </article>
-        <article class="card">
-          <p class="card-number">04</p>
-          <h3>Journaling &amp; review</h3>
-          <p>Every decision is recorded and reviewed, including the trades we choose not to take.</p>
-        </article>
-      </div>
-    </section>
+<section id="ai"><div class="kicker">AI in Trading</div><h2>The potential of AI in trading.</h2>
+<p class="muted" style="max-width:780px">Content coming. This area is reserved and will be filled as the work develops.</p>
+<div class="grid" aria-label="AI in Trading content loading placeholder">
+<div class="skel"><div class="bar short"></div><div class="bar tall"></div><div class="bar"></div><div class="bar mid"></div></div>
+<div class="skel"><div class="bar short"></div><div class="bar tall"></div><div class="bar"></div><div class="bar mid"></div></div>
+<div class="skel"><div class="bar short"></div><div class="bar tall"></div><div class="bar"></div><div class="bar mid"></div></div>
+</div></section>
 
-    <section class="section" id="principles" aria-labelledby="principles-title">
-      <div class="section-heading">
-        <p class="section-label">Principles</p>
-        <h2 id="principles-title">Process over prediction.</h2>
-      </div>
+<section id="results"><div class="kicker">Results · Transparency</div><h2>Prop and live, separate.</h2>
+<p class="muted" style="max-width:800px">Results will be published here by account type and period — never blended. Until verified data is posted, this skeleton stands in its place.</p>
+<div class="grid2">
+<div class="card"><div class="label">Prop Firm</div><div class="bar tall" style="width:55%"></div><p class="muted">Win rate · [period]</p>
+<table><tr><th>Metric</th><th>Value</th></tr><tr><td>Trades taken</td><td>[ ]</td></tr><tr><td>Average R</td><td>[ ]</td></tr><tr><td>Max drawdown</td><td>[ ]</td></tr><tr><td>Last updated</td><td>[date]</td></tr></table></div>
+<div class="card"><div class="label">Live</div><div class="bar tall" style="width:55%"></div><p class="muted">Win rate · [period]</p>
+<table><tr><th>Metric</th><th>Value</th></tr><tr><td>Trades taken</td><td>[ ]</td></tr><tr><td>Average R</td><td>[ ]</td></tr><tr><td>Max drawdown</td><td>[ ]</td></tr><tr><td>Last updated</td><td>[date]</td></tr></table></div>
+</div>
+<p class="muted" style="margin-top:22px"><strong style="color:var(--text)">Disclaimer:</strong> JC Trading Co publishes general information about its work and results for transparency and education. Nothing here is financial, investment, or trading advice, a signal, or an offer or solicitation. Trading involves substantial risk of loss. Past results do not guarantee future results.</p>
+</section>
 
-      <ol class="principles">
-        <li>
-          <h3>Risk first</h3>
-          <p>Protecting capital comes before pursuing opportunity.</p>
-        </li>
-        <li>
-          <h3>Evidence over opinion</h3>
-          <p>Ideas earn trust through testing, records, and review.</p>
-        </li>
-        <li>
-          <h3>Preparation over reaction</h3>
-          <p>The plan is made before the market demands a decision.</p>
-        </li>
-        <li>
-          <h3>Human judgment stays final</h3>
-          <p>Tools can inform a decision. They do not make it for us.</p>
-        </li>
-      </ol>
+<section id="social"><div class="kicker">Follow</div><h2>JC Trading Co, everywhere.</h2>
+<p class="muted">Fill in the exact handles/URLs below — placeholders only, nothing guessed.</p>
+<div>
+<span class="ph">Instagram: [ @handle / URL ]</span>
+<span class="ph">X: [ @handle / URL ]</span>
+<span class="ph">Facebook: [ page / URL ]</span>
+<span class="ph">TikTok: [ @handle / URL ]</span>
+<span class="ph">Email: jchau@jctrading-company.com</span>
+</div></section>
 
-      <div class="process" aria-label="Operating process">
-        <span>Research</span><span aria-hidden="true">→</span>
-        <span>Plan</span><span aria-hidden="true">→</span>
-        <span>Approve</span><span aria-hidden="true">→</span>
-        <span>Review</span>
-      </div>
-    </section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <p class="section-label">Contact</p>
-      <h2 id="contact-title">Business inquiries</h2>
-      <p>For company-related inquiries, contact us by email.</p>
-      <a class="contact-email" href="mailto:jchau@jctrading-company.com">jchau@jctrading-company.com</a>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div>
-      <p class="footer-brand">JC Trading Co</p>
-      <p>jctrading-company.com</p>
-    </div>
-    <p class="disclaimer">
-      This website is for general information about JC Trading Co only. It is not
-      financial, investment, or trading advice, and it is not an offer or solicitation
-      to buy or sell any security or futures contract. Trading involves substantial
-      risk of loss.
-    </p>
-    <p class="copyright">© 2026 JC Trading Co. All rights reserved.</p>
-  </footer>
-</body>
-</html>
+</main>
+<footer><div class="wrap">© JC Trading Co · Founded by Justin Chau · jchau@jctrading-company.com<br>
+General information only. Not financial advice. Trading involves substantial risk of loss.</div></footer>
+</body></html>
