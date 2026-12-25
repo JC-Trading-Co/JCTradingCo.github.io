@@ -3,7 +3,7 @@
 <meta name="description" content="JC Trading Co explores the potential of AI in trading with founder discipline, rigorous process, and transparent results.">
 <style>
 :root{--bg:#0d0d0f;--panel:#141416;--line:#26262a;--text:#f2efe9;--muted:#a8a49b;--accent:#c9b48a;--radius:18px}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
+*{box-sizing:border-box}html{background:var(--bg)}body{margin:0;background:transparent;color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6}
 a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 32px}html,body{overflow-x:hidden}img,svg{max-width:100%;height:auto}
 header{position:sticky;top:0;background:rgba(13,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
 .nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;gap:20px;flex-wrap:wrap}
@@ -112,7 +112,7 @@ General information only. Not financial advice. Trading involves substantial ris
 (()=>{const c=document.getElementById('geo'),x=c.getContext('2d');let W,H,tile;
 const a=54,h=a*Math.sqrt(3)/2;
 function makeTile(){tile=document.createElement('canvas');tile.width=a*2;tile.height=h*2;const g=tile.getContext('2d');
-g.strokeStyle='rgba(255,255,255,.085)';g.lineWidth=1;
+g.strokeStyle='rgba(255,255,255,.17)';g.lineWidth=1;
 for(let r=-1;r<3;r++){const y=r*h;for(let col=-1;col<3;col++){const px=col*a-(r%2?a/2:0);
 for(let up=0;up<2;up++){g.beginPath();
 if(!up){g.moveTo(px,y+h);g.lineTo(px+a/2,y);g.lineTo(px+a,y+h)}else{g.moveTo(px+a/2,y);g.lineTo(px+a,y+h);g.lineTo(px+3*a/2,y)}
@@ -125,7 +125,7 @@ const pat=x.createPattern(tile,'repeat');x.save();x.translate(0,-(sy%(h*2)));x.f
 // gentle wave light, top-left to bottom-right, crest to crest
 const span=W+H,off=((t*.045)%span);
 for(let k=-1;k<3;k++){const cx=off+k*span*.62,grad=x.createRadialGradient(cx*.55,cx*.45,0,cx*.55,cx*.45,span*.34);
-grad.addColorStop(0,'rgba(255,255,255,.075)');grad.addColorStop(.55,'rgba(255,255,255,.028)');grad.addColorStop(1,'rgba(255,255,255,0)');
+grad.addColorStop(0,'rgba(255,255,255,.13)');grad.addColorStop(.55,'rgba(255,255,255,.028)');grad.addColorStop(1,'rgba(255,255,255,0)');
 x.fillStyle=grad;x.fillRect(0,0,W,H)}
 for(let i=0;i<18;i++){const sx=(i*197)%W,sy2=(((i*149)-sy*.35)%H+H)%H,tw=.5+.5*Math.sin(t*.002+i*1.7);
 x.beginPath();x.arc(sx,sy2,1.3,0,7);x.fillStyle=`rgba(255,255,255,${.06+tw*.22})`;x.fill()}
