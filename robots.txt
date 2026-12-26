@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://jctrading-company.com/sitemap.xml
